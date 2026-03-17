@@ -1,0 +1,182 @@
+// ============ HOTELS DATA ============
+export const HOTELS = [
+  {
+    id: 1,
+    name: "The Grand Meridian",
+    location: "Santorini, Greece",
+    city: "Santorini",
+    country: "Greece",
+    category: "Luxury",
+    rating: 4.9,
+    reviews: 2847,
+    pricePerNight: 580,
+    description: "Perched on the volcanic caldera cliffs, The Grand Meridian offers unparalleled views of the Aegean Sea. Experience world-class amenities, private infinity pools, and culinary excellence in this iconic Cycladic sanctuary.",
+    amenities: ["Infinity Pool", "Spa & Wellness", "Fine Dining", "Private Beach", "Helicopter Pad", "Butler Service", "Gym", "Wine Cellar", "Kids Club", "Water Sports"],
+    images: [
+      "https://images.unsplash.com/photo-1570213489059-0aac6626cade?w=1200&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1615880484746-a134be9a6ecf?w=1200&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=1200&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1200&auto=format&fit=crop",
+    ],
+    panorama360: "https://images.unsplash.com/photo-1602343168117-bb8ffe3e2e9f?w=2400&auto=format&fit=crop",
+    featured: true,
+    tags: ["Sea View", "Romantic", "Honeymooners"],
+  },
+  {
+    id: 2,
+    name: "Maldive Pearl Resort",
+    location: "Baa Atoll, Maldives",
+    city: "Baa Atoll",
+    country: "Maldives",
+    category: "Overwater Villas",
+    rating: 4.8,
+    reviews: 1923,
+    pricePerNight: 1200,
+    description: "Step directly from your overwater villa into crystal-clear lagoons teeming with marine life. The Maldive Pearl blends ultimate privacy with barefoot luxury in UNESCO Biosphere Reserve waters.",
+    amenities: ["Overwater Villas", "Snorkeling", "Scuba Diving", "Sunset Cruise", "Spa", "Private Plunge Pool", "Gym", "Yoga Deck", "Water Sports", "Fine Dining"],
+    images: [
+      "https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=1200&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1551918120-9739cb430c6d?w=1200&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1540541338287-41700207dee6?w=1200&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1590523741831-ab7e8b8f9c7f?w=1200&auto=format&fit=crop",
+    ],
+    panorama360: "https://images.unsplash.com/photo-1573843981267-be1999ff37cd?w=2400&auto=format&fit=crop",
+    featured: true,
+    tags: ["Overwater", "Marine Life", "Romantic"],
+  },
+  {
+    id: 3,
+    name: "Alpine Lodge Zermatt",
+    location: "Zermatt, Switzerland",
+    city: "Zermatt",
+    country: "Switzerland",
+    category: "Mountain Retreat",
+    rating: 4.7,
+    reviews: 1456,
+    pricePerNight: 420,
+    description: "Nestled beneath the iconic Matterhorn, Alpine Lodge Zermatt combines rustic Swiss charm with contemporary luxury. Ski-in ski-out access, fondue evenings, and Matterhorn views from every suite.",
+    amenities: ["Ski-in/Ski-out", "Sauna & Steam", "Fondue Restaurant", "Ski Storage", "Heated Pool", "Fireplace Lounge", "Gym", "Hiking Guides", "Spa", "Concierge"],
+    images: [
+      "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1200&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=1200&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=1200&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1584132967334-10e028bd69f7?w=1200&auto=format&fit=crop",
+    ],
+    panorama360: "https://images.unsplash.com/photo-1509316785289-025f5b846b35?w=2400&auto=format&fit=crop",
+    featured: false,
+    tags: ["Mountains", "Skiing", "Winter Sports"],
+  },
+  {
+    id: 4,
+    name: "Kyoto Sakura Ryokan",
+    location: "Kyoto, Japan",
+    city: "Kyoto",
+    country: "Japan",
+    category: "Traditional Ryokan",
+    rating: 4.9,
+    reviews: 3210,
+    pricePerNight: 380,
+    description: "Experience authentic Japanese hospitality in a centuries-old ryokan surrounded by sakura gardens. Traditional tatami rooms, private onsen baths, and kaiseki dining create an unforgettable cultural immersion.",
+    amenities: ["Private Onsen", "Tatami Rooms", "Kaiseki Dining", "Tea Ceremony", "Zen Garden", "Yukata & Geta", "Spa", "Cultural Activities", "Airport Transfer", "Sake Bar"],
+    images: [
+      "https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=1200&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=1200&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=1200&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1200&auto=format&fit=crop",
+    ],
+    panorama360: "https://images.unsplash.com/photo-1545569341-9eb8b30979d9?w=2400&auto=format&fit=crop",
+    featured: true,
+    tags: ["Cultural", "Traditional", "Onsen"],
+  },
+  {
+    id: 5,
+    name: "Amalfi Cliff House",
+    location: "Positano, Italy",
+    city: "Positano",
+    country: "Italy",
+    category: "Boutique",
+    rating: 4.6,
+    reviews: 987,
+    pricePerNight: 340,
+    description: "Cascading down Positano's cliffside, Amalfi Cliff House is a mosaic of terracotta, lemon groves, and Mediterranean blue. Private terraces, a sea-facing pool, and authentic Neapolitan cuisine.",
+    amenities: ["Cliffside Pool", "Sea Terrace", "Italian Restaurant", "Lemon Orchard", "Boat Trips", "Wine Tasting", "Spa", "Yoga", "Cooking Classes", "Concierge"],
+    images: [
+      "https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?w=1200&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=1200&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1549638441-b787d2e11f14?w=1200&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1562790351-d273a961e0e9?w=1200&auto=format&fit=crop",
+    ],
+    panorama360: "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=2400&auto=format&fit=crop",
+    featured: false,
+    tags: ["Coastal", "Romantic", "Mediterranean"],
+  },
+  {
+    id: 6,
+    name: "New York Pinnacle",
+    location: "Manhattan, New York, USA",
+    city: "New York",
+    country: "USA",
+    category: "Urban Luxury",
+    rating: 4.7,
+    reviews: 5620,
+    pricePerNight: 650,
+    description: "Soaring above Central Park with floor-to-ceiling views of the Manhattan skyline. New York Pinnacle redefines urban luxury — Michelin-starred dining, rooftop bar, and personalized city experiences.",
+    amenities: ["Rooftop Bar", "Michelin Restaurant", "Spa", "Fitness Center", "Central Park View", "Concierge", "Airport Limo", "Business Center", "Pool", "Pet-Friendly"],
+    images: [
+      "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=1200&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1596436889106-be35e843f974?w=1200&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1590490360182-c33d57733427?w=1200&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=1200&auto=format&fit=crop",
+    ],
+    panorama360: "https://images.unsplash.com/photo-1499092346589-b9b6be3e94b2?w=2400&auto=format&fit=crop",
+    featured: true,
+    tags: ["City Views", "Business", "Skyline"],
+  },
+];
+
+export const ROOMS = [
+  { id: 101, hotelId: 1, type: "Deluxe Caldera Suite", capacity: 2, price: 580, bedType: "King", area: 65, floor: 3, description: "Panoramic caldera views with private terrace and plunge pool.", available: true, image: "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=800&auto=format&fit=crop", amenities: ["Private Plunge Pool", "Caldera View", "King Bed", "Marble Bath"] },
+  { id: 102, hotelId: 1, type: "Honeymoon Cave Suite", capacity: 2, price: 920, bedType: "King", area: 85, floor: 2, description: "Traditional cave architecture with infinity pool and outdoor Jacuzzi.", available: true, image: "https://images.unsplash.com/photo-1584132967334-10e028bd69f7?w=800&auto=format&fit=crop", amenities: ["Infinity Pool", "Outdoor Jacuzzi", "Cave Architecture", "Butler"] },
+  { id: 103, hotelId: 1, type: "Sea View Superior", capacity: 3, price: 420, bedType: "Queen", area: 48, floor: 1, description: "Elegant room with sea views and private balcony.", available: false, image: "https://images.unsplash.com/photo-1618773928121-c32242e63f39?w=800&auto=format&fit=crop", amenities: ["Sea View", "Balcony", "Queen Bed", "Minibar"] },
+
+  { id: 201, hotelId: 2, type: "Overwater Bungalow", capacity: 2, price: 1200, bedType: "King", area: 90, floor: 0, description: "Glass floor panels reveal the underwater world beneath your feet.", available: true, image: "https://images.unsplash.com/photo-1439066615861-d1af74d74000?w=800&auto=format&fit=crop", amenities: ["Glass Floor", "Private Deck", "Snorkel Gear", "Plunge Pool"] },
+  { id: 202, hotelId: 2, type: "Beach Villa", capacity: 4, price: 1800, bedType: "2 Kings", area: 140, floor: 0, description: "Secluded beachfront villa with private pool and garden.", available: true, image: "https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?w=800&auto=format&fit=crop", amenities: ["Private Pool", "Beach Access", "2 Bedrooms", "BBQ"] },
+
+  { id: 301, hotelId: 3, type: "Matterhorn View Room", capacity: 2, price: 420, bedType: "King", area: 52, floor: 4, description: "Wake up to breathtaking Matterhorn views from your Swiss chalet room.", available: true, image: "https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=800&auto=format&fit=crop", amenities: ["Mountain View", "Fireplace", "Ski Storage", "Balcony"] },
+  { id: 302, hotelId: 3, type: "Alpine Family Suite", capacity: 5, price: 680, bedType: "2 Queen + Bunk", area: 95, floor: 3, description: "Spacious family suite with bunk beds and mountain panorama.", available: true, image: "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&auto=format&fit=crop", amenities: ["Family Suite", "Bunk Beds", "Mountain View", "Kitchenette"] },
+
+  { id: 401, hotelId: 4, type: "Sakura Tatami Suite", capacity: 2, price: 380, bedType: "Futon", area: 58, floor: 2, description: "Traditional tatami room with private garden and onsen access.", available: true, image: "https://images.unsplash.com/photo-1553444836-bc6c8d340d56?w=800&auto=format&fit=crop", amenities: ["Private Onsen", "Tatami Flooring", "Garden View", "Yukata"] },
+  { id: 402, hotelId: 4, type: "Zen Garden Room", capacity: 2, price: 280, bedType: "Queen", area: 42, floor: 1, description: "Minimalist room overlooking the traditional zen garden.", available: false, image: "https://images.unsplash.com/photo-1540518614846-7eded433c457?w=800&auto=format&fit=crop", amenities: ["Zen Garden View", "Western Bed", "Tea Set", "Air Con"] },
+
+  { id: 501, hotelId: 5, type: "Cliffside Terrace Room", capacity: 2, price: 340, bedType: "Queen", area: 45, floor: 3, description: "Private terrace overlooking the Tyrrhenian Sea and Positano village.", available: true, image: "https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=800&auto=format&fit=crop", amenities: ["Sea Terrace", "Sea View", "Espresso Bar", "Marble Bath"] },
+
+  { id: 601, hotelId: 6, type: "Central Park View Suite", capacity: 2, price: 650, bedType: "King", area: 75, floor: 42, description: "Unobstructed Central Park views from your sky-high luxury suite.", available: true, image: "https://images.unsplash.com/photo-1549638441-b787d2e11f14?w=800&auto=format&fit=crop", amenities: ["Central Park View", "42nd Floor", "King Bed", "Jacuzzi"] },
+  { id: 602, hotelId: 6, type: "Skyline Penthouse", capacity: 4, price: 2200, bedType: "2 Kings", area: 210, floor: 55, description: "360-degree Manhattan skyline views from the ultimate penthouse.", available: true, image: "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=800&auto=format&fit=crop", amenities: ["360° Views", "Private Bar", "Jacuzzi", "Chef's Kitchen"] },
+];
+
+export const INITIAL_BOOKINGS = [
+  { id: "BK001", userId: "user1", hotelId: 1, roomId: 101, checkIn: "2025-08-10", checkOut: "2025-08-15", guests: 2, totalPrice: 2900, status: "confirmed", createdAt: "2025-07-01" },
+  { id: "BK002", userId: "user2", hotelId: 2, roomId: 201, checkIn: "2025-09-01", checkOut: "2025-09-07", guests: 2, totalPrice: 7200, status: "pending", createdAt: "2025-07-10" },
+  { id: "BK003", userId: "user1", hotelId: 4, roomId: 401, checkIn: "2025-10-20", checkOut: "2025-10-25", guests: 2, totalPrice: 1900, status: "confirmed", createdAt: "2025-07-15" },
+];
+
+export const TESTIMONIALS = [
+  { id: 1, name: "Amelia Chen", location: "San Francisco, USA", rating: 5, text: "LuxeStay transformed our anniversary trip into something magical. The Santorini booking was seamless and the hotel exceeded every expectation.", avatar: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&auto=format&fit=crop" },
+  { id: 2, name: "James Whitfield", location: "London, UK", rating: 5, text: "The 360° room preview feature helped us choose the perfect overwater villa. Absolutely worth every penny. Will definitely use again.", avatar: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=80&auto=format&fit=crop" },
+  { id: 3, name: "Sofia Martínez", location: "Madrid, Spain", rating: 5, text: "Impeccable service from search to checkout. Our Kyoto ryokan was a cultural dream. LuxeStay curates only the finest properties.", avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=80&auto=format&fit=crop" },
+];
+
+export const DESTINATIONS = [
+  { name: "Greece", image: "https://images.unsplash.com/photo-1533104816931-20fa691ff6ca?w=600&auto=format&fit=crop", hotels: 124 },
+  { name: "Maldives", image: "https://images.unsplash.com/photo-1573843981267-be1999ff37cd?w=600&auto=format&fit=crop", hotels: 87 },
+  { name: "Japan", image: "https://images.unsplash.com/photo-1492571350019-22de08371fd3?w=600&auto=format&fit=crop", hotels: 203 },
+  { name: "Italy", image: "https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?w=600&auto=format&fit=crop", hotels: 341 },
+  { name: "Switzerland", image: "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?w=600&auto=format&fit=crop", hotels: 156 },
+  { name: "USA", image: "https://images.unsplash.com/photo-1499092346589-b9b6be3e94b2?w=600&auto=format&fit=crop", hotels: 892 },
+];
+
+export const USERS_DB = [
+  { id: "user1", name: "Priya Sharma", email: "priya@example.com", password: "user123", role: "user", avatar: "", phone: "+91 98765 43210", joined: "2024-01-15" },
+  { id: "user2", name: "Rahul Mehra", email: "rahul@example.com", password: "user456", role: "user", avatar: "", phone: "+91 87654 32109", joined: "2024-03-22" },
+  { id: "admin1", name: "Admin Manager", email: "admin@luxestay.com", password: "admin123", role: "admin", avatar: "", phone: "+91 99999 00000", joined: "2023-01-01" },
+];
